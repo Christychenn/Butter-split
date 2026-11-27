@@ -4,7 +4,7 @@
 
 **A multi-currency group expense splitter that turns a messy pile of shared receipts into the shortest possible list of "who pays whom."**
 
-🔗 **Live demo:** https://christychenn.github.io/split-bill/?demo  
+🔗 **Live demo:** https://christychenn.github.io/Butter-split/?demo  
 *(demo mode: fictional sample data, nothing is saved to the cloud)*
 🌐 Interface language: Traditional Chinese
 
